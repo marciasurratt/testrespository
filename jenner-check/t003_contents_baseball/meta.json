@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_contents_baseball",
+  "source_file": "baseball_content.sas",
+  "source_blob_sha": "4de61ff9d5f3460c4e2a85d719c19536508d11e8",
+  "source_commit": "09b6e13266dd94398cf31f2851ec730677c1a030",
+  "notes": "Copied byte-for-byte; reads a sashelp data set so no sample data is shipped."
+}

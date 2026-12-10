@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-10T06:45:53.704562Z",
+  "_captured_run_id": "r_2084e333ffc74e4e8306147bf64ba432",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: There were 9 observations read from the data set SASHELP.CLASS.",
+    "NOTE: PROCEDURE PRINT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

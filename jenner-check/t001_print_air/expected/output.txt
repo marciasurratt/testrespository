@@ -1,0 +1,10 @@
+                                                   The Jenner System             06:45 Thursday, December 10, 2026     1
+
+                                                Obs         DATE    AIR
+
+                                                 1     01JAN1949    112
+                                                 2     01FEB1949    118
+                                                 3     01MAR1949    132
+                                                 4     01APR1949    129
+                                                 5     01MAY1949    121
+
