@@ -1,0 +1,56 @@
+                                                   The Jenner System             06:45 Thursday, December 10, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        SASHELP.BASEBALL       Observations          68
+                         Member Type          DATA                   Variables             24
+                         Engine               PARQUET                Indexes               0
+                         Created              12/10/2026 06:45:55    Observation Length    208
+                         Last Modified        12/10/2026 06:45:55    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label                1986 MLB batting statistics
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+          Data Set Page Size  24576
+          Max Obs per Page    117
+          Filename            /tmp/work/r_456006a21ec1482fb81406bc0904dbd5/tmp/jenner-jenhelp/baseball.parquet
+          Release Created     1.5.138
+          Host Created        LINUX
+          Inode Number        11893914
+          Access Permission   rw-r--r--
+          File Size (bytes)   16307
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                #    Variable     Type    Len    Label
+
+                               10    crAtBat      Num       8    Career at bats
+                               15    crBB         Num       8    Career walks
+                               11    crHits       Num       8    Career hits
+                               12    crHome       Num       8    Career home runs
+                               14    crRBI        Num       8    Career RBI
+                               13    crRuns       Num       8    Career runs
+                               23    Div          Char      8    League Division
+                               17    Division     Char      8    Division (E/W)
+                               16    League       Char      8    League (AL/NL)
+                               24    logSalary    Num       8    Log of 1987 salary
+                                1    Name         Char     18    Player name
+                               20    nAssts       Num       8    Assists (1986)
+                                3    nAtBat       Num       8    Times at bat (1986)
+                                8    nBB          Num       8    Walks (1986)
+                               21    nError       Num       8    Errors (1986)
+                                4    nHits        Num       8    Hits (1986)
+                                5    nHome        Num       8    Home runs (1986)
+                               19    nOuts        Num       8    Put outs (1986)
+                                7    nRBI         Num       8    Runs batted in (1986)
+                                6    nRuns        Num       8    Runs scored (1986)
+                               18    Position     Char      8
+                               22    Salary       Num       8    1987 salary (thousands)
+                                2    Team         Char     12    Team name
+                                9    yrMajor      Num       8    Years in major leagues
+

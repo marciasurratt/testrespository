@@ -1,0 +1,13 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          proc print data=sashelp.air(obs=5);
+5          run;
+
+NOTE: There were 5 observations read from the data set SASHELP.AIR.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

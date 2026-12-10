@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_print_class_girls",
+  "source_file": "print class girls.sas",
+  "source_blob_sha": "35c19c865ee886fb24cca9c80c8f549491c6f3a6",
+  "source_commit": "09b6e13266dd94398cf31f2851ec730677c1a030",
+  "notes": "Copied byte-for-byte; reads a sashelp data set so no sample data is shipped."
+}
